@@ -1,0 +1,14 @@
+# Ignore datasets
+downloaded_images/
+
+# Ignore test images
+test_images/
+
+# Ignore large CSV
+temm 2/cattle_export.csv
+
+# Ignore pickle database
+*.pkl
+
+# Ignore system files
+.DS_Store
